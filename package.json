@@ -1,0 +1,44 @@
+{
+  "name": "@kvnloo/strobe-sim",
+  "version": "0.1.0",
+  "description": "Framework-free visual strobe and occlusion simulator (Senaptec-style 8-quadrant / 4-cycle strobe glasses, screen-safe occlusion training). Zero dependencies, zero-allocation hot path.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "strobe",
+    "occlusion",
+    "senaptec",
+    "visual-training",
+    "sports-vision",
+    "canvas",
+    "zero-dependency"
+  ],
+  "author": "Kevin Rajan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/kvnloo/strobe-sim.git"
+  }
+}
